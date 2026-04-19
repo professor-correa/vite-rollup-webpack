@@ -1,0 +1,20 @@
+{
+  "name": "vite-rollup-webpack",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:vite": "vite build --outDir dist-vite",
+    "build:rollup": "rollup -c",
+    "build:webpack": "webpack",
+    "build:all": "npm run build:vite && npm run build:rollup && npm run build:webpack"
+  },
+  "devDependencies": {
+    "@rollup/plugin-terser": "^0.4.4",
+    "rollup": "^4.71.1",
+    "vite": "^6.4.6",
+    "webpack": "^5.114.4",
+    "webpack-cli": "^6.0.1"
+  }
+}
