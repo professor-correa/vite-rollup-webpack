@@ -3,7 +3,7 @@ export function sum(a, b) {
 }
 
 export function average(numbers) {
-  return sum(...numbers) / numbers.length
+  return numbers.reduce(sum, 0) / numbers.length
 }
 
 export function unused() {
